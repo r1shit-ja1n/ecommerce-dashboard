@@ -51,7 +51,7 @@ Bash
 streamlit run app.py
 The dashboard will automatically open in your default web browser at http://localhost:8501.
 
-#☁️ Deployment
+☁️ Deployment
 This application is fully deployed and hosted on Streamlit Community Cloud. The deployment pipeline is connected directly to the main branch of this repository, ensuring continuous delivery—any new commits pushed to GitHub instantly trigger a live rebuild of the dashboard.
 
 Developed by Rishit Jain
